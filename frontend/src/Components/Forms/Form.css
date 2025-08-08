@@ -1,0 +1,9 @@
+
+.form{
+    width: 50%;
+    height: 65%;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    box-shadow: 0 0 10px #ccc;
+}
