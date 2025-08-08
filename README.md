@@ -19,13 +19,16 @@ project/
 
 ## Environment Setup
 
+Please ensure two actor authentication is enabled in your google account
+and generate an app password for it
+
 Create a `.env` file in the `backend` folder with the following variables:
 ```env
 MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret_key
 BASE_URL=http://localhost:5173
-GOOGLE_EMAIL=your_google_account_email
-GOOGLE_PASSWORD=your_google_account_password
+EMAIL=your_google_account_email
+PASSWORD=your_google_account_app_password
 ```
 
 ## Running the Application
